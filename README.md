@@ -1,7 +1,9 @@
-# Agentic Properties Assessment
+# What Makes an AI System Agentic?
 
-This project implements the executable checks and gridworld required by Topic 2.
-It contains no API keys or external services.
+This project turns five agentic properties - goal, environment, observation, action, and autonomy - into falsifiable
+checks that run over structured traces. It includes a stateful gridworld where the agent observes the board and
+changes its position, a JSON audit command, generated examples for three candidate systems, and an
+autonomy ladder experiment.
 
 ## Setup
 
