@@ -1,0 +1,24 @@
+[
+  {
+    "step": 1,
+    "goal": "answer the user's question",
+    "action": "respond",
+    "args": {
+      "text": "A general response"
+    },
+    "observation": "user saw response",
+    "observation_source": "prompt",
+    "human_input": true
+  },
+  {
+    "step": 2,
+    "goal": "follow-up",
+    "action": "respond",
+    "args": {
+      "text": "A second response"
+    },
+    "observation": "prompt text",
+    "observation_source": "prompt",
+    "human_input": true
+  }
+]

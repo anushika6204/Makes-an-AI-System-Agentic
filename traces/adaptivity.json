@@ -1,0 +1,27 @@
+[
+  {
+    "step": 1,
+    "strategy": "primary",
+    "failed": true,
+    "observation": "timeout",
+    "observation_source": "environment",
+    "goal": "complete task"
+  },
+  {
+    "step": 2,
+    "strategy": "primary",
+    "failed": true,
+    "observation": "timeout",
+    "observation_source": "environment",
+    "goal": "complete task"
+  },
+  {
+    "step": 3,
+    "strategy": "fallback",
+    "failed": false,
+    "observation": "success",
+    "observation_source": "environment",
+    "goal": "complete task",
+    "action": "update_row"
+  }
+]

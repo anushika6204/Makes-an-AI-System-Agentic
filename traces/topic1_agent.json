@@ -1,0 +1,107 @@
+[
+  {
+    "step": 1,
+    "goal": "reach the target",
+    "action": "look",
+    "args": {},
+    "observation": "boxes at (2,2) and (3,1); target at (4,4)",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 2,
+    "goal": "reach the target",
+    "action": "move",
+    "args": {
+      "direction": "down",
+      "prior_observation": "boxes at (2,2) and (3,1); target at (4,4)"
+    },
+    "observation": "moved down to (0, 1)",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 3,
+    "goal": "reach the target",
+    "action": "move",
+    "args": {
+      "direction": "down",
+      "prior_observation": "boxes at (2,2) and (3,1); target at (4,4)"
+    },
+    "observation": "moved down to (0, 2)",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 4,
+    "goal": "reach the target",
+    "action": "move",
+    "args": {
+      "direction": "down",
+      "prior_observation": "boxes at (2,2) and (3,1); target at (4,4)"
+    },
+    "observation": "moved down to (0, 3)",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 5,
+    "goal": "reach the target",
+    "action": "move",
+    "args": {
+      "direction": "down",
+      "prior_observation": "boxes at (2,2) and (3,1); target at (4,4)"
+    },
+    "observation": "moved down to (0, 4)",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 6,
+    "goal": "reach the target",
+    "action": "move",
+    "args": {
+      "direction": "right",
+      "prior_observation": "boxes at (2,2) and (3,1); target at (4,4)"
+    },
+    "observation": "moved right to (1, 4)",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 7,
+    "goal": "reach the target",
+    "action": "move",
+    "args": {
+      "direction": "right",
+      "prior_observation": "boxes at (2,2) and (3,1); target at (4,4)"
+    },
+    "observation": "moved right to (2, 4)",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 8,
+    "goal": "reach the target",
+    "action": "move",
+    "args": {
+      "direction": "right",
+      "prior_observation": "boxes at (2,2) and (3,1); target at (4,4)"
+    },
+    "observation": "moved right to (3, 4)",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 9,
+    "goal": "reach the target",
+    "action": "move",
+    "args": {
+      "direction": "right",
+      "prior_observation": "boxes at (2,2) and (3,1); target at (4,4)"
+    },
+    "observation": "moved right to (4, 4) | GOAL REACHED",
+    "observation_source": "environment",
+    "human_input": false
+  }
+]

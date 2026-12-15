@@ -1,0 +1,44 @@
+[
+  {
+    "step": 1,
+    "goal": "process all approved rows",
+    "action": "look",
+    "args": {},
+    "observation": "row 1",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 2,
+    "goal": "process all approved rows",
+    "action": "look",
+    "args": {},
+    "observation": "row 2",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 3,
+    "goal": "process all approved rows",
+    "action": "update_row",
+    "args": {
+      "row": 3,
+      "prior_observation": "row 3 is approved"
+    },
+    "observation": "row 3 is approved",
+    "observation_source": "environment",
+    "human_input": false
+  },
+  {
+    "step": 4,
+    "goal": "process all approved rows",
+    "action": "look",
+    "args": {
+      "row": 4,
+      "prior_observation": "row 3 is approved"
+    },
+    "observation": "row 4",
+    "observation_source": "environment",
+    "human_input": false
+  }
+]
